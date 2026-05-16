@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">PvzWiki</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="welcome">Bienvenido</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <string name="title_activity_almanac_search_screen">AlmanacSearchScreen</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="welcome2">¡Únete a la batalla contra los zombies!</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="register_invite">¿No tienes cuenta? Registrarse</string>
+    <string name="user">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+    <string name="login_invite">¿No tienes cuenta? Iniciar Sesión</string>
+    <string name="terms">Al darle click en Registrarse, aceptas los términos y condiciones.</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_characters">CharactersActivity</string>
+    <string name="title_activity_api_service">ApiService</string>
+    <string name="title_activity_retrofit_client.kt">RetrofitClient.kt</string>
+    <string name="title_activity_text_field_composable">TextFieldComposable</string>
+    <string name="title_activity_quest">QuestActivity</string>
+    <string name="title_activity_quest_insert">QuestInsertActivity</string>
+    <string name="title_activity_quest_update">QuestUpdateActivity</string>
+    <string name="title_activity_quest_delete">QuestDeleteActivity</string>
+    <string name="title_activity_map">MapActivity</string>
+    <string name="title_activity_level_detail">LevelDetailActivity</string>
+    <string name="title_activity_estadistica_list">EstadisticaListActivity</string>
+    <string name="title_activity_estadistica_chart">EstadisticaChartActivity</string>
+    <string name="title_activity_characters_detail">CharactersDetailActivity</string>
+    <string name="title_activity_gallery">GalleryActivity</string>
+
+</resources>
